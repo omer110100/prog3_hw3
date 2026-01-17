@@ -1,0 +1,6 @@
+battleship
+*.exe
+*.o
+build/
+.vscode/
+.idea/
